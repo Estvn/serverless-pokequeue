@@ -1,0 +1,10 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python 
+# azure-monitor-opentelemetry 
+
+azure-functions
+requests
+python-dotenv
+
+pandas # Modelar los datos en estructuras de datos rectangulares
+azure-storage-blob==12.22.0
